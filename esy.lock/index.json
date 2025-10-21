@@ -1,0 +1,31 @@
+{
+  "checksum": "cbab85cf797c244fc2a61043da7fec94",
+  "root": "esy-ninja@link-dev:./esy.json",
+  "node": {
+    "esy-ninja@link-dev:./esy.json": {
+      "id": "esy-ninja@link-dev:./esy.json",
+      "name": "esy-ninja",
+      "version": "link-dev:./esy.json",
+      "source": { "type": "link-dev", "path": ".", "manifest": "esy.json" },
+      "overrides": [],
+      "dependencies": [
+        "@opam/conf-cmake@github:spotandjake/cmake:esy.json#fe7c168e28b93a8732a6003857c4b0e844f7ad17@d41d8cd9"
+      ],
+      "devDependencies": []
+    },
+    "@opam/conf-cmake@github:spotandjake/cmake:esy.json#fe7c168e28b93a8732a6003857c4b0e844f7ad17@d41d8cd9": {
+      "id": "@opam/conf-cmake@github:spotandjake/cmake:esy.json#fe7c168e28b93a8732a6003857c4b0e844f7ad17@d41d8cd9",
+      "name": "@opam/conf-cmake",
+      "version": "github:spotandjake/cmake:esy.json#fe7c168e28b93a8732a6003857c4b0e844f7ad17",
+      "source": {
+        "type": "install",
+        "source": [
+          "github:spotandjake/cmake:esy.json#fe7c168e28b93a8732a6003857c4b0e844f7ad17"
+        ]
+      },
+      "overrides": [],
+      "dependencies": [],
+      "devDependencies": []
+    }
+  }
+}

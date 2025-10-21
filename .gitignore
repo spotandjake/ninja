@@ -48,3 +48,7 @@
 # Visual Studio files
 /.vs/
 /out/
+
+
+# esy
+_esy/

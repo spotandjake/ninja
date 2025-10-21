@@ -11,6 +11,6 @@
     "install": ["cp -r #{self.target_dir / 'build-cmake/'} #{self.bin}"]
   },
   "dependencies": {
-    "@opam/conf-cmake": "grain-lang/cmake:esy.json#dbb594e3fd388ac94262c133a35f280d7630d806"
+    "@opam/conf-cmake": "spotandjake/cmake:esy.json#fe7c168e28b93a8732a6003857c4b0e844f7ad17"
   }
 }

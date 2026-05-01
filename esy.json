@@ -1,0 +1,12 @@
+{
+  "name": "esy-ninja",
+  "version": "1.13.2",
+  "description": "Esy ninja build",
+  "esy": {
+    "buildsInSource": true,
+    "build": [
+      "./configure.py --bootstrap"
+    ],
+    "install": ["cp #{self.target_dir / 'ninja'} #{self.bin / 'ninja'}"]
+  }
+}

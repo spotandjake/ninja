@@ -48,3 +48,7 @@
 # Visual Studio files
 /.vs/
 /out/
+
+# Esy
+node_modules/
+_esy/

@@ -1,0 +1,44 @@
+{
+  "checksum": "e6d9b98ffea00338f5b4966a54f58e3b",
+  "root": "esy-ninja@link-dev:./esy.json",
+  "node": {
+    "esy-ninja@link-dev:./esy.json": {
+      "id": "esy-ninja@link-dev:./esy.json",
+      "name": "esy-ninja",
+      "version": "link-dev:./esy.json",
+      "source": { "type": "link-dev", "path": ".", "manifest": "esy.json" },
+      "overrides": [],
+      "dependencies": [
+        "@opam/conf-cmake@github:grain-lang/cmake:esy.json#033cab656dc71a6488b3c1ca6ea45099f794bd03@d41d8cd9"
+      ],
+      "devDependencies": [],
+      "available": [
+        [ "darwin", "x86_64" ],
+        [ "darwin", "arm64" ],
+        [ "linux", "x86_64" ],
+        [ "windows", "x86_64" ]
+      ]
+    },
+    "@opam/conf-cmake@github:grain-lang/cmake:esy.json#033cab656dc71a6488b3c1ca6ea45099f794bd03@d41d8cd9": {
+      "id": "@opam/conf-cmake@github:grain-lang/cmake:esy.json#033cab656dc71a6488b3c1ca6ea45099f794bd03@d41d8cd9",
+      "name": "@opam/conf-cmake",
+      "version": "github:grain-lang/cmake:esy.json#033cab656dc71a6488b3c1ca6ea45099f794bd03",
+      "source": {
+        "type": "install",
+        "source": [
+          "github:grain-lang/cmake:esy.json#033cab656dc71a6488b3c1ca6ea45099f794bd03"
+        ]
+      },
+      "overrides": [],
+      "dependencies": [],
+      "devDependencies": [],
+      "available": [
+        [ "darwin", "x86_64" ],
+        [ "darwin", "arm64" ],
+        [ "linux", "x86_64" ],
+        [ "windows", "x86_64" ]
+      ]
+    }
+  },
+  "platformSpecific": {}
+}
